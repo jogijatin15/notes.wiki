@@ -1,11 +1,12 @@
-## Named exports
+# Named exports
 
 export const b = () => {
   console.log("hello world.....");
 }
 
-import { b } from './example' // function b is a named export
-                              // all named non default export, to be imported with curly {} braces
+// function b is a named export
+// all named non default export, to be imported with curly {} braces
+import { b } from './example' 
 b();
 
 ***
@@ -16,8 +17,9 @@ const b = () => {
 }
 export default b;
 
-import b from './example' // any file can have only one default export, but can have other named exports at the same time
-                          // default exports can be imported by any name like here 'b'
+// any file can have only one default export, but can have other named exports at the same time
+// default exports can be imported by any name like here 'b'
+import b from './example'
 b();
 
 OR
@@ -36,7 +38,7 @@ champ();
 ***
 
 ## Not allowed. 
-This is trying to export a default and declare a variable at the same time, which is invalid syntax
+// This is trying to export a default and declare a variable at the same time, which is invalid syntax
 export default const a = () => {
   console.log("here comes the first one");
 }
@@ -45,3 +47,5 @@ export default const a = () => {
 export default function a() {
   console.log("here comes the first one");
 }
+
+![view](https://github.com/jogijatin15/notes/blob/master/import-export-es6.png)
