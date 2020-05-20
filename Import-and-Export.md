@@ -1,14 +1,16 @@
-// Named exports
-`export const b = () => {`
-  `console.log("hello world.....");`
-`}`
+## Named exports
 
-`import { b } from './example' // function b is a named export`
-                              `// all named non default export, to be imported with curly {} braces`
-`b();`
-/* =========================================================================================================== */
+export const b = () => {
+  console.log("hello world.....");
+}
 
-// Default exports
+import { b } from './example' // function b is a named export
+                              // all named non default export, to be imported with curly {} braces
+b();
+
+***
+
+## Default exports
 const b = () => {
   console.log("hello world again.....");
 }
@@ -30,15 +32,16 @@ OR
 import champ from './example'
 champ();
 
-/* =========================================================================================================== */
 
+***
 
-// Not allowed. This is trying to export a default and declare a variable at the same time, which is invalid syntax
+## Not allowed. 
+This is trying to export a default and declare a variable at the same time, which is invalid syntax
 export default const a = () => {
   console.log("here comes the first one");
 }
 
-// allowed
+### Allowed
 export default function a() {
   console.log("here comes the first one");
 }
