@@ -1,11 +1,11 @@
 // Named exports
-export const b = () => {
-  console.log("hello world.....");
-}
+`export const b = () => {`
+  `console.log("hello world.....");`
+`}`
 
-import { b } from './example' // function b is a named export
-                              // all named non default export, to be imported with curly {} braces
-b();
+`import { b } from './example' // function b is a named export`
+                              `// all named non default export, to be imported with curly {} braces`
+`b();`
 /* =========================================================================================================== */
 
 // Default exports
